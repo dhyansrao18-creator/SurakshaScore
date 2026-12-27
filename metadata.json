@@ -1,0 +1,6 @@
+{
+  "name": "SurakshaScore",
+  "description": "An explainable cyber security awareness platform that scores suspicious messages and links for phishing, digital arrest scams, and malicious apps using interpretable data science features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
